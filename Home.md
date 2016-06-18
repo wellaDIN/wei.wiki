@@ -25,4 +25,10 @@ In particular, three IDMs have been produced:
 **WebSite**
 
 The result of the technical phase follows by the result of the design phase. In particular, a  [website](http://www.weigroup.altervista.org/) has been developed. Furthermore, an Android application has been developed through the usage of the [PhoneGap](https://build.phonegap.com/) platform.
+
 More information about the development of the website can be found in the readme file.
+
+
+**The team**
+* Francesco Rinaldi,
+* Giuseppe Luigi Leandro Russo
