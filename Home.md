@@ -6,7 +6,10 @@
 
 **Specification**
 
-f
+This project has been assigned during the course 'Hypermedia Application (Web and Multimedia)' by Franca Garzotto.
+In particular, the following specifications have been provided for the designing of the project and the technical development:
+* [Design Specifications](https://www.dropbox.com/s/v5be6e9md54yo06/UPDATED%20VERSION%20OF%20DESIGN%20PROJECT%20SPECIFICATIONS%20(v3)%20(1).pdf?dl=1)
+* [Technological Specification](https://www.dropbox.com/s/b1nyd8itv0vtrtv/UPDATED%20VERSION%20OF%20TECHNOLOGY%20PROJECT%20SPECIFICATIONS%20(V3).pdf?dl=1)
 
 **Design Document**
 
