@@ -9,7 +9,7 @@
 This project has been assigned during the course 'Hypermedia Application (Web and Multimedia)' by Franca Garzotto.
 In particular, the following specifications have been provided for the designing of the project and the technical development:
 * [Design Specifications](https://www.dropbox.com/s/v5be6e9md54yo06/UPDATED%20VERSION%20OF%20DESIGN%20PROJECT%20SPECIFICATIONS%20(v3)%20(1).pdf?dl=1)
-* [Technological Specification](https://www.dropbox.com/s/b1nyd8itv0vtrtv/UPDATED%20VERSION%20OF%20TECHNOLOGY%20PROJECT%20SPECIFICATIONS%20(V3).pdf?dl=1)
+* [Technology Specification](https://www.dropbox.com/s/b1nyd8itv0vtrtv/UPDATED%20VERSION%20OF%20TECHNOLOGY%20PROJECT%20SPECIFICATIONS%20(V3).pdf?dl=1)
 
 **Design Document**
 
@@ -24,4 +24,5 @@ In particular, three IDMs have been produced:
 
 **WebSite**
 
-http://weigroup.altervista.org/
+The result of the technical phase follows by the result of the design phase. In particular, a  [website](http://www.weigroup.altervista.org/) has been developed. Furthermore, an Android application has been developed through the usage of the [PhoneGap](https://build.phonegap.com/) platform.
+More information about the development of the website can be found in the readme file.
