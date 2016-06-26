@@ -22,13 +22,13 @@ In particular, three IDMs have been produced:
 * L-IDM ([click](https://www.dropbox.com/sh/x76ygltzk3fc7yq/AAAc6QV1Scg2-FGQJHUNtiqPa/Rinaldi_Russo-P1-17052016-L-IDM.pdf?dl=1)) shows logical details;
 * P-IDM ([here](https://www.dropbox.com/sh/x76ygltzk3fc7yq/AAAotbQfyDMbGQKcsGsLF2PHa/Rinaldi_Russo-P1-17052016-P-IDM.pdf?dl=1)) shows the design for the actual page.
 
-**WebSite**
+**WebSite and Application**
 
-The result of the technical phase follows by the result of the design phase. In particular, a  [website](http://www.weigroup.altervista.org/) has been developed. Furthermore, an Android application has been developed through the usage of the [PhoneGap](https://build.phonegap.com/) platform.
+The result of the technical phase follows by the result of the design phase. In particular, a  [website](http://www.weigroup.altervista.org/) has been developed. Furthermore, an Android application has been developed through the usage of the [PhoneGap](https://build.phonegap.com/) platform. You can download the application for Android by clicking [here](https://www.dropbox.com/sh/jlgxjhdttb5te30/AAAZ_3T-gb2ELrC6W8LlMGpza/Wei.apk?dl=1).
 
 More information about the development of the website can be found in the readme file.
 
 
 **The team**
-* Francesco Rinaldi,
+* Francesco Rinaldi
 * Giuseppe Luigi Leandro Russo
